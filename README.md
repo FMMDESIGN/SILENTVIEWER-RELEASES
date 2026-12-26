@@ -36,6 +36,10 @@ required.
   size.
 - **Smooth navigation**: orbit, pan, zoom, auto-rotate, adaptive grid, X/Y/Z axes and
   reframe.
+- **Heavy meshes**: indexed geometry above 200,000 triangles reduces GPU memory and
+  vertex work without changing the rendered result.
+- **Prepared styles**: edge and wireframe data are built in the background after loading,
+  not on the first style switch.
 - **One simple gesture**: drag the file into the window or open it from the file manager.
 - **PNG export** of the current view with the active style.
 - **Everything local**: no telemetry and no uploads. The only network connection is the
