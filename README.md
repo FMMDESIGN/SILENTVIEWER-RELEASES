@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  Windows 10/11 · Ubuntu/Debian · Fedora/RHEL/openSUSE · AppImage portatile
+  Windows 10/11 · Zorin OS/Ubuntu/Debian · Fedora/RHEL/openSUSE · AppImage portatile
 </p>
 
 <p align="center">
@@ -75,24 +75,32 @@ Limiti da conoscere:
 ## Scarica e installa
 
 Scegli il pacchetto per il tuo sistema dalla pagina
-[Ultima release](https://github.com/FMMDESIGN/SILENTVIEWER-RELEASES/releases/latest).
+[Ultima release](https://github.com/FMMDESIGN/SILENTVIEWER-RELEASES/releases/latest),
+scarica il file e poi esegui il comando corrispondente.
 
 | Sistema | Pacchetto | Installazione |
 | --- | --- | --- |
 | Windows 10/11 x64 | Installer `.exe` | Esegui il file e conferma il prompt UAC |
-| Ubuntu, Debian, Mint | `.deb` x86_64 | `sudo apt install ./SilentViewer-*-linux-amd64.deb` |
+| Zorin OS, Ubuntu, Debian, Mint | `.deb` x86_64 | `sudo apt install ./SilentViewer-*-linux-amd64.deb` |
 | Fedora, RHEL | `.rpm` x86_64 | `sudo dnf install --nogpgcheck ./SilentViewer-*-linux-x86_64.rpm` |
 | openSUSE | `.rpm` x86_64 | `sudo zypper install --allow-unsigned-rpm ./SilentViewer-*-linux-x86_64.rpm` |
 | Linux portatile | AppImage x86_64 | `chmod +x SilentViewer-*-linux-x86_64.AppImage` e avvialo |
 
 Esegui i comandi nella cartella in cui hai scaricato il pacchetto. I nomi dei file
 contengono la versione; `*` nella tabella indica proprio la parte da adattare al file
-scaricato. Su Ubuntu/Debian in alternativa puoi usare `sudo dpkg -i` e poi
+scaricato. Su Zorin OS/Ubuntu/Debian in alternativa puoi usare `sudo dpkg -i` e poi
 `sudo apt-get install -f` per risolvere le dipendenze.
+
+> [!TIP]
+> Zorin OS è basato su Ubuntu: usa il pacchetto `.deb` amd64 con il comando indicato.
 
 > [!IMPORTANT]
 > I pacchetti non sono firmati digitalmente. Windows SmartScreen può mostrare un avviso
 > e l'editore risulta sconosciuto. Scarica solo da questa pagina.
+
+> [!NOTE]
+> `apt install` non scarica il file: scarica prima il `.deb` dalla pagina delle release,
+> poi esegui il comando nella cartella in cui si trova.
 
 Se il sistema non ha FUSE 2, l'AppImage si avvia con
 `./SilentViewer-*-linux-x86_64.AppImage --appimage-extract-and-run`.
