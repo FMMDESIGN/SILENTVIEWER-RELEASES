@@ -5,133 +5,145 @@
 </p>
 
 <p align="center">
-  <strong>I tuoi modelli 3D, chiari da ogni lato.</strong><br>
-  Visualizzatore desktop per STL, OBJ, PLY, GLB, glTF, FBX, 3MF, AMF e Collada.
+  <strong>Your 3D models, clear from every angle.</strong><br>
+  Desktop viewer for STL, OBJ, PLY, GLB, glTF, FBX, 3MF, AMF and Collada.
 </p>
 
 <p align="center">
-  <a href="https://github.com/FMMDESIGN/SILENTVIEWER-RELEASES/releases/latest"><strong>⬇ Scarica l'ultima versione</strong></a>
+  <a href="https://github.com/FMMDESIGN/SILENTVIEWER-RELEASES/releases/latest"><strong>⬇ Download the latest version</strong></a>
 </p>
 
 <p align="center">
-  Windows 10/11 · Zorin OS/Ubuntu/Debian · Fedora/RHEL/openSUSE · AppImage portatile
+  Windows 10/11 · Zorin OS/Ubuntu/Debian · Fedora/RHEL/openSUSE · Portable AppImage<br>
+  Available in English, Italiano and 日本語
 </p>
 
 <p align="center">
-  <img src="assets/studio.png" alt="SilentViewer con un modello 3D aperto" width="100%">
+  <img src="assets/studio.png" alt="SilentViewer with a 3D model open" width="100%">
 </p>
 
-## Cosa fa
+## What it does
 
-SilentViewer apre un modello 3D in locale e lo mostra con la geometria giusta per
-esaminarlo: misure immediate, vista fluida e stili di resa pensati per leggere meglio
-forme, spigoli e superfici. Non serve caricare nulla e non serve una connessione.
+SilentViewer opens a 3D model locally and shows it with the right geometry for close
+inspection: instant measurements, smooth navigation and render styles designed to make
+shapes, edges and surfaces easier to read. Nothing is uploaded and no connection is
+required.
 
-- **Nove formati 3D**: STL, OBJ, PLY, GLB, glTF, FBX, 3MF, AMF e Collada.
-- **Dieci stili di resa**: Studio, Creta, Filamento, Pixel art, Normali, Raggi X,
-  Wireframe, Progetto (cianografia), Aurora e Flat.
-- **Misure immediate**: ingombro X/Y/Z, numero di triangoli, volume, superficie e peso
-  del file.
-- **Vista fluida**: orbita, pan, zoom, ruota automatica, griglia adattiva, assi X/Y/Z e
-  reinquadro.
-- **Un solo gesto**: trascina il file nella finestra oppure aprilo dal file manager.
-- **Export PNG** della vista corrente, con lo stile attivo.
-- **Tutto in locale**: nessuna telemetria e nessun upload. L'unica connessione è il
-  controllo degli aggiornamenti.
+- **Nine 3D formats**: STL, OBJ, PLY, GLB, glTF, FBX, 3MF, AMF and Collada.
+- **Ten render styles**: Studio, Clay, Filament, Pixel art, Normals, X-ray, Wireframe,
+  Blueprint, Aurora and Flat.
+- **Instant measurements**: X/Y/Z bounds, triangle count, volume, surface area and file
+  size.
+- **Smooth navigation**: orbit, pan, zoom, auto-rotate, adaptive grid, X/Y/Z axes and
+  reframe.
+- **One simple gesture**: drag the file into the window or open it from the file manager.
+- **PNG export** of the current view with the active style.
+- **Everything local**: no telemetry and no uploads. The only network connection is the
+  update check.
 
-## Un modello, dieci sguardi
+## One model, ten looks
 
-| Creta | Filamento | Wireframe |
+| Clay | Filament | Wireframe |
 | --- | --- | --- |
-| ![Creta](assets/clay.png) | ![Filamento](assets/filament.png) | ![Wireframe](assets/wire.png) |
+| ![Clay](assets/clay.png) | ![Filament](assets/filament.png) | ![Wireframe](assets/wire.png) |
 
-| Progetto | Aurora | Raggi X |
+| Blueprint | Aurora | X-ray |
 | --- | --- | --- |
-| ![Progetto](assets/blueprint.png) | ![Aurora](assets/aurora.png) | ![Raggi X](assets/xray.png) |
+| ![Blueprint](assets/blueprint.png) | ![Aurora](assets/aurora.png) | ![X-ray](assets/xray.png) |
 
-## Formati supportati
+## Supported formats
 
-SilentViewer legge la geometria; materiali e texture non vengono caricati. Gli stili
-dell'app sostituiscono la resa originale del file.
+SilentViewer reads geometry; materials and textures are not loaded. The app’s render
+styles replace the original file appearance.
 
-| Formato | Estensioni | Unità e orientamento |
+| Format | Extensions | Units and orientation |
 | --- | --- | --- |
-| STL | `.stl` | Millimetri, Z-up |
-| OBJ | `.obj` | Millimetri, Y-up ruotato in Z-up |
-| PLY | `.ply` | Millimetri, Z-up |
-| GLB, glTF | `.glb`, `.gltf` | Scala ×1000, Y-up ruotato in Z-up |
-| FBX | `.fbx` | `UnitScaleFactor` ×10, Y-up ruotato in Z-up |
-| 3MF | `.3mf` | Unità dichiarata: µm, mm, cm, in, ft, m. Z-up |
-| AMF | `.amf` | Millimetri, Z-up |
-| Collada | `.dae` | Scala ×1000, Y-up ruotato in Z-up |
+| STL | `.stl` | Millimeters, Z-up |
+| OBJ | `.obj` | Millimeters, Y-up rotated to Z-up |
+| PLY | `.ply` | Millimeters, Z-up |
+| GLB, glTF | `.glb`, `.gltf` | Scale ×1000, Y-up rotated to Z-up |
+| FBX | `.fbx` | `UnitScaleFactor` ×10, Y-up rotated to Z-up |
+| 3MF | `.3mf` | Declared unit: µm, mm, cm, in, ft, m. Z-up |
+| AMF | `.amf` | Millimeters, Z-up |
+| Collada | `.dae` | Scale ×1000, Y-up rotated to Z-up |
 
-Limiti da conoscere:
+Known limits:
 
-- Un `.gltf` con buffer esterni va convertito in `.glb` o in glTF con dati incorporati;
-  Draco e Meshopt non sono supportati.
-- STEP, IGES, VRML e 3DS non sono supportati.
-- Il volume è indicativo sulle mesh aperte.
+- A `.gltf` with external buffers must be converted to `.glb` or to glTF with embedded
+  data; Draco and Meshopt are not supported.
+- STEP, IGES, VRML and 3DS are not supported.
+- Volume is indicative on open meshes.
 
-## Scarica e installa
+## Download and install
 
-Scegli il pacchetto per il tuo sistema dalla pagina
-[Ultima release](https://github.com/FMMDESIGN/SILENTVIEWER-RELEASES/releases/latest),
-scarica il file e poi esegui il comando corrispondente.
+Choose the package for your system from the
+[latest release](https://github.com/FMMDESIGN/SILENTVIEWER-RELEASES/releases/latest),
+download the file, then run the matching command.
 
-| Sistema | Pacchetto | Installazione |
+| System | Package | Installation |
 | --- | --- | --- |
-| Windows 10/11 x64 | Installer `.exe` | Esegui il file e conferma il prompt UAC |
+| Windows 10/11 x64 | Installer `.exe` | Run the file and confirm the UAC prompt |
 | Zorin OS, Ubuntu, Debian, Mint | `.deb` x86_64 | `sudo apt install ./SilentViewer-*-linux-amd64.deb` |
 | Fedora, RHEL | `.rpm` x86_64 | `sudo dnf install --nogpgcheck ./SilentViewer-*-linux-x86_64.rpm` |
 | openSUSE | `.rpm` x86_64 | `sudo zypper install --allow-unsigned-rpm ./SilentViewer-*-linux-x86_64.rpm` |
-| Linux portatile | AppImage x86_64 | `chmod +x SilentViewer-*-linux-x86_64.AppImage` e avvialo |
+| Linux (portable) | AppImage x86_64 | `chmod +x SilentViewer-*-linux-x86_64.AppImage` and run it |
 
-Esegui i comandi nella cartella in cui hai scaricato il pacchetto. I nomi dei file
-contengono la versione; `*` nella tabella indica proprio la parte da adattare al file
-scaricato. Su Zorin OS/Ubuntu/Debian in alternativa puoi usare `sudo dpkg -i` e poi
-`sudo apt-get install -f` per risolvere le dipendenze.
-
-> [!TIP]
-> Zorin OS è basato su Ubuntu: usa il pacchetto `.deb` amd64 con il comando indicato.
+Run the commands from the folder where you downloaded the package. The file names include
+the version; the `*` in the table stands for the version part you need to keep. On
+Zorin OS/Ubuntu/Debian you can also use `sudo dpkg -i` and then
+`sudo apt-get install -f` to resolve dependencies.
 
 > [!IMPORTANT]
-> I pacchetti non sono firmati digitalmente. Windows SmartScreen può mostrare un avviso
-> e l'editore risulta sconosciuto. Scarica solo da questa pagina.
+> The packages are not digitally signed. Windows SmartScreen may show a warning and the
+> publisher will be unknown. Download only from this page.
 
 > [!NOTE]
-> `apt install` non scarica il file: scarica prima il `.deb` dalla pagina delle release,
-> poi esegui il comando nella cartella in cui si trova.
+> `apt install` does not download the file: first download the `.deb` from the releases
+> page, then run the command in the folder where the file is stored.
 
-Se il sistema non ha FUSE 2, l'AppImage si avvia con
+> [!TIP]
+> Zorin OS is based on Ubuntu: use the `.deb` package with the command shown above.
+
+If FUSE 2 is not available, start the AppImage with
 `./SilentViewer-*-linux-x86_64.AppImage --appimage-extract-and-run`.
 
-### Requisiti
+### Requirements
 
-- **Windows**: Windows 10/11 a 64 bit.
-- **Linux**: x86_64 con un desktop GTK 3. I pacchetti `.deb` e `.rpm` installano le
-  dipendenze necessarie tramite il gestore di pacchetti.
-- **AppImage**: Linux x86_64; FUSE 2 oppure l'opzione `--appimage-extract-and-run`.
-- **macOS**: non è al momento supportato.
+- **Windows**: Windows 10/11, 64-bit.
+- **Linux**: x86_64 with a GTK 3 desktop. The `.deb` and `.rpm` packages install their
+  required dependencies through the system package manager.
+- **AppImage**: Linux x86_64; FUSE 2 or the `--appimage-extract-and-run` option.
+- **macOS**: not supported at this time.
 
-## Aggiornamenti
+## Updates
 
-Su Windows, nell'AppImage e nelle installazioni `.deb`/`.rpm` l'app controlla GitHub
-Releases circa cinque secondi dopo l'avvio, chiede se scaricare la nuova versione e
-chiede conferma prima di riavviare e installare. Se si sceglie «Più tardi»,
-l'aggiornamento viene applicato alla successiva chiusura. I pacchetti `.deb` e `.rpm`
-richiedono l'autorizzazione di amministratore per l'installazione dell'aggiornamento.
+On Windows, in the AppImage and in `.deb`/`.rpm` installations, the app checks GitHub
+Releases about five seconds after startup, asks whether to download the new version,
+and asks for confirmation before restarting and installing. If you choose “Later”, the
+update is applied the next time the app closes. The `.deb` and `.rpm` packages require
+administrator authorization to install the update.
 
-Il controllo usa soltanto `github.com` e non invia dati del modello né informazioni
-d'uso. Se l'app è offline, il controllo fallisce in silenzio.
+The check only contacts `github.com` and sends no model data or usage information. When
+the app is offline, the check fails silently.
 
-## Rete, privacy e licenza
+## Network, privacy and license
 
-- Il modello viene letto e analizzato sul computer: non viene caricato da nessuna parte.
-- Non ci sono telemetria, login o cronologia remota.
-- Le preferenze restano in locale nel profilo dell'app.
-- L'unica richiesta di rete è il controllo aggiornamenti su GitHub Releases.
+- The model is read and analysed on your computer and is never uploaded.
+- There is no telemetry, login or remote history.
+- Preferences stay local in the app profile.
+- The only network request is the update check against GitHub Releases.
 
-SilentViewer è distribuito con [licenza MIT](LICENSE).
+SilentViewer is distributed under the [MIT License](LICENSE).
+
+## Looking for a desktop CAD?
+
+SilentViewer shares its roots with [SilentCAD](https://silentcad.com/) — Simple Desktop
+3D Modeling. If you want to design or edit a model before printing it, get SilentCAD
+from its official download page.
+
+<p align="center">
+  <a href="https://silentcad.com/#download"><strong>Download SilentCAD →</strong></a>
+</p>
 
 ---
 
