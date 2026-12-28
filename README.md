@@ -15,7 +15,7 @@
 
 <p align="center">
   Windows 10/11 · Zorin OS/Ubuntu/Debian · Fedora/RHEL/openSUSE · Portable AppImage<br>
-  Available in English, Italiano and 日本語
+  Available in English, Italian and 日本語
 </p>
 
 <p align="center">
